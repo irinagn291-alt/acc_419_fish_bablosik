@@ -60,9 +60,9 @@
 	<key>NSLocationWhenInUseUsageDescription</key>
 	<string>Save the fishing point and fetch weather for that point when you choose.</string>
 	<key>NSCameraUsageDescription</key>
-	<string>Photograph your catch to keep the image with a journal entry.</string>
+	<string>Photograph your catch for your journal, or take a photo or video to attach to a form.</string>
 	<key>NSPhotoLibraryUsageDescription</key>
-	<string>Pick a catch photo to attach to your private fishing journal.</string>
+	<string>Choose a catch photo for your journal, or a photo or video to attach to a form.</string>
 	<key>NSPhotoLibraryAddUsageDescription</key>
 	<string>Keep a designed catch card in Photos when you tap Save card.</string>
 	<key>UIApplicationSceneManifest</key>
@@ -76,5 +76,7 @@
 	<string>$(CODE_SIGNING_ALLOWED)</string>
 	<key>ITSAppUsesNonExemptEncryption</key>
 	<false/>
+	<key>NSMicrophoneUsageDescription</key>
+	<string>Use the microphone to record sound in a video you attach to a form.</string>
 </dict>
 </plist>

@@ -1,118 +1,146 @@
 {
-  "sourceLanguage": "en",
-  "strings": {
-    "NSLocationWhenInUseUsageDescription": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Save the fishing point and fetch weather for that point when you choose."
-          }
-        },
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Speichere deinen Angelplatz und rufe auf Wunsch das Wetter dort ab."
-          }
-        },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Enregistrez le lieu de pêche et récupérez sa météo si vous le souhaitez."
-          }
-        },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Guarda el punto de pesca y consulta su tiempo cuando lo elijas."
+  "sourceLanguage" : "en",
+  "strings" : {
+    "CFBundleDisplayName" : {
+      "comment" : "Bundle display name",
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "FIsh Bablosik"
           }
         }
       }
     },
-    "NSCameraUsageDescription": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Photograph your catch to keep the image with a journal entry."
-          }
-        },
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Fotografiere deinen Fang, um das Bild im Tagebuch zu behalten."
-          }
-        },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Photographiez votre prise pour la conserver dans le carnet."
-          }
-        },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Fotografía tu captura para guardarla en una entrada."
+    "CFBundleName" : {
+      "comment" : "Bundle name",
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "ReedLedger"
           }
         }
       }
     },
-    "NSPhotoLibraryUsageDescription": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Pick a catch photo to attach to your private fishing journal."
+    "NSCameraUsageDescription" : {
+      "comment" : "Privacy - Camera Usage Description",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fotografiere deinen Fang für das Tagebuch oder nimm ein Foto oder Video für ein Formular auf."
           }
         },
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Wähle ein Fangfoto für dein privates Angeltagebuch."
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Photograph your catch for your journal, or take a photo or video to attach to a form."
           }
         },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Choisissez une photo de prise pour votre carnet privé."
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fotografía tu captura para el diario o toma una foto o un vídeo para adjuntarlo a un formulario."
           }
         },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Elige una foto de captura para tu diario privado."
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Photographiez votre prise pour le carnet ou prenez une photo ou une vidéo à joindre à un formulaire."
           }
         }
       }
     },
-    "NSPhotoLibraryAddUsageDescription": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Keep a designed catch card in Photos when you tap Save card."
+    "NSLocationWhenInUseUsageDescription" : {
+      "comment" : "Privacy - Location When In Use Usage Description",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Speichere deinen Angelplatz und rufe auf Wunsch das Wetter dort ab."
           }
         },
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Speichere eine gestaltete Fangkarte in Fotos, wenn du dies auswählst."
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Save the fishing point and fetch weather for that point when you choose."
           }
         },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Conservez une fiche de prise dans Photos à votre demande."
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Guarda el punto de pesca y consulta su tiempo cuando lo elijas."
           }
         },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Guarda una ficha de captura en Fotos cuando lo solicites."
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Enregistrez le lieu de pêche et récupérez sa météo si vous le souhaitez."
+          }
+        }
+      }
+    },
+    "NSPhotoLibraryAddUsageDescription" : {
+      "comment" : "Privacy - Photo Library Additions Usage Description",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Speichere eine gestaltete Fangkarte in Fotos, wenn du dies auswählst."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Keep a designed catch card in Photos when you tap Save card."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Guarda una ficha de captura en Fotos cuando lo solicites."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Conservez une fiche de prise dans Photos à votre demande."
+          }
+        }
+      }
+    },
+    "NSPhotoLibraryUsageDescription" : {
+      "comment" : "Privacy - Photo Library Usage Description",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wähle ein Fangfoto für dein Tagebuch oder ein Foto oder Video für ein Formular."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Choose a catch photo for your journal, or a photo or video to attach to a form."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Elige una foto de tu captura para el diario o una foto o un vídeo para adjuntarlo a un formulario."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Choisissez une photo de votre prise pour le carnet ou une photo ou vidéo à joindre à un formulaire."
           }
         }
       }
     }
   },
-  "version": "1.0"
+  "version" : "1.0"
 }

@@ -2,21 +2,40 @@ import SwiftUI
 import UniformTypeIdentifiers
 import WidgetKit
 
-@main struct rA:App {
- @UIApplicationDelegateAdaptor(rD.self) var life
- @StateObject var v=rV()
- @Environment(\.scenePhase) var phase
- var body:some Scene {WindowGroup{Group {
-#if targetEnvironment(simulator)
-    if let index = StoreCaptureRoute.index { StoreCaptureScene(index: index) }
-    else { rLaunch() }
-#else
-    rLaunch()
-#endif
-}.environmentObject(v).tint(qAccent).onChange(of:phase){_,p in if p == .active {rD.plan();let stamp=v.pack.cache?.fetched ?? v.pack.cache?.at ?? .distantPast
- let changedPoint=v.point.map{v.pack.cache?.lat != $0.0 || v.pack.cache?.lon != $0.1} ?? false
- if UserDefaults.standard.bool(forKey:"onlineWeather") && (abs(stamp.timeIntervalSinceNow)>3600 || changedPoint){Task{await v.refresh()}}
- if UserDefaults.standard.bool(forKey:"cloudEnabled") {Task{await v.sync()}}}}}}
+@main struct rA: App {
+  @UIApplicationDelegateAdaptor(rD.self) var life
+  @StateObject var v = rV()
+  @Environment(\.scenePhase) var phase
+  var body: some Scene {
+    WindowGroup {
+      LaunchContent {
+        Group {
+          #if targetEnvironment(simulator)
+            if let index = StoreCaptureRoute.index {
+              StoreCaptureScene(index: index)
+            } else {
+              rLaunch()
+            }
+          #else
+            rLaunch()
+          #endif
+        }.environmentObject(v).tint(qAccent).onChange(of: phase) { _, p in
+          if p == .active {
+            rD.plan()
+            let stamp = v.pack.cache?.fetched ?? v.pack.cache?.at ?? .distantPast
+            let changedPoint =
+              v.point.map { v.pack.cache?.lat != $0.0 || v.pack.cache?.lon != $0.1 } ?? false
+            if UserDefaults.standard.bool(forKey: "onlineWeather")
+              && (abs(stamp.timeIntervalSinceNow) > 3600 || changedPoint)
+            {
+              Task { await v.refresh() }
+            }
+            if UserDefaults.standard.bool(forKey: "cloudEnabled") { Task { await v.sync() } }
+          }
+        }
+      }
+    }
+  }
 }
 struct rHome:View {
  @EnvironmentObject var v:rV
@@ -29,7 +48,7 @@ struct rHome:View {
  rSettings().tabItem{Label(qL("Tools"),systemImage:"slider.horizontal.3")}.tag(3)
  }.sheet(isPresented:$add){rEdit(row:rE())}
  .alert(qL("FIsh Bablosik"),isPresented:Binding(get:{ !v.issue.isEmpty },set:{if !$0 {v.issue=""}})){Button(qL("OK")){v.issue=""}}message:{Text(v.issue)}
- .onOpenURL{u in if u.host == "add"{add=true}else if u.host == "map"{tab=1}else if u.host == "activity"{tab=2}}
+ .onNativeURL{u in if u.host == "add"{add=true}else if u.host == "map"{tab=1}else if u.host == "activity"{tab=2}}
  }
 }
 struct rJournal:View {

@@ -33,7 +33,7 @@ ignore_language_directory_validation true
 overwrite_screenshots true
 screenshot_processing_timeout 3600
 skip_app_version_update false
-app_version "1.3"
+app_version "1.4"
 
 submit_for_review false
 automatic_release false
